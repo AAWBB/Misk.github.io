@@ -4,14 +4,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="0;url=./salih-tracker/">
   <title>مسك</title>
-</head>
-<body>
   <script>
     window.location.replace("./salih-tracker/");
   </script>
-  <a href="./salih-tracker/">فتح تطبيق مسك</a>
+</head>
+<body>
+  <p>جارٍ فتح تطبيق مسك...</p>
+  <a href="./salih-tracker/">اضغط هنا لفتح التطبيق</a>
 </body>
 </html>
+
 
