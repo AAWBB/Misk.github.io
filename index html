@@ -1,0 +1,15 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0; url=./salih-tracker%20%281%29/">
+  <title>مسك</title>
+</head>
+<body>
+  <script>
+    window.location.replace("./salih-tracker%20%281%29/");
+  </script>
+  <a href="./salih-tracker%20%281%29/">فتح تطبيق مسك</a>
+</body>
+</html>
